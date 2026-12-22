@@ -194,7 +194,7 @@ node --check lib/catalog.js; node --check bin/dsh-home.mjs; node --check bin/dsh
 - **非精确归因**：见「数据来源与边界」。
 - **per-preset 差异**：`capabilities` 是 Host 级汇总；某个具体 preset 未必能调用其中每一项。
 - **官方目录**：`installable` 只列 `listBundles()` 报告为 official、未安装、未启用且 availability 不是 `missing` 的条目；安装时以 DSH 的 Plugins 页/`plugin_manager` 实际校验为准。
-- **`Config.listConfigs` 可读性**：本插件用无依赖的 Standard Schema；若 DSH 某版本只在 Settings 显示 schemastery 字段，不影响 `/dsh-home on|off` 与 profile 配置生效。
+- **配置 schema 的可读性**：本插件用无依赖的 Standard Schema（Cordis 的 `Config['~standard'].validate`），不是 schemastery。因此 `cordis_inspect` 的 `Config.listConfigs` 会把该行标为 `unsupported`，Settings 也不会为它生成字段表单；这不影响 Cordis 激活时校验配置、`/dsh-home on|off` 通过 `configEditor` 持久化，或直接编辑 profile 的 `cordis.patch.yml` 里的 `openToOtherAgents`、`homeDir` 等字段。
 - 仅在 DSH `0.3.0-rc.2` 上实机验证；其它 0.3.x 可能可用，但事件/服务契约变化时需回归。
 
 ## 许可
