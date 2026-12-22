@@ -5,6 +5,11 @@
   "description": "Publishes a DSH home for other agents: which plugins DSH offers, what they add, and how to extend DSH. Switch with /dsh-home on|off.",
   "license": "MIT",
   "author": "TyroKeki",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TyroKeki/dsh-home.git"
+  },
+  "homepage": "https://github.com/TyroKeki/dsh-home#readme",
   "type": "module",
   "main": "./index.js",
   "exports": {

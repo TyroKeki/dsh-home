@@ -69,7 +69,7 @@
 
 ### 另一台电脑
 
-1. 克隆仓库，进入目录：`git clone <repo> dsh-home`。
+1. 克隆公开仓库 [TyroKeki/dsh-home](https://github.com/TyroKeki/dsh-home) 并进入目录：`git clone https://github.com/TyroKeki/dsh-home.git dsh-home`。
 2. DSH → **插件** → **添加插件** → 选择包含 `package.json` 的 `dsh-home` 目录；安装并启用 **DSH 之家**。
 3. 打开任意会话，输入 `/dsh-home status` 确认已打开、home 已写入。
 4. 目标运行版本 `0.3.0-rc.2`（`engines.dsh: ^0.3.0-rc.2`），无需构建与安装依赖。
