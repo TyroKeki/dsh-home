@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DSH 之家",
+    "description": "在 <DSH_HOME>/home 为其它 agent 发布一个「DSH 之家」：装了哪些插件，DSH 暴露了哪些工具、技能、命令与 MCP 服务器，哪些官方插件可以安装，以及如何扩展 DSH。打开后，DSH 内的 agent 会得到一个只读的 dsh_home 工具和一行提示词指引；其它 harness 可以读取 home 文件、调用它的 CLI，或接入它的 MCP 服务器（见 INTEGRATING.md）。用 /dsh-home on|off 开关，或设置插件配置中的 openToOtherAgents；关闭会撤回目录并留下关闭提示。home 是持久化的快照，只写入 home 目录内的文件，不访问网络。"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DSH home",
+    "description": "Publishes a DSH home for other agents under <DSH_HOME>/home: which plugins are installed, what tools, skills, commands and MCP servers DSH exposes, which official plugins can be installed, and how to extend DSH. When open, DSH agents get the read-only dsh_home tool and a compact prompt pointer; other harnesses can read the home, run its CLI, or attach its MCP server (see INTEGRATING.md). Use /dsh-home on|off to switch it, or set openToOtherAgents in the plugin configuration; closing withdraws the catalogue and leaves a closed notice. The home is a persisted snapshot and only files under the home directory are written. No network access."
+  }
+}

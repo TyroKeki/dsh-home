@@ -1,0 +1,6 @@
+# dsh-home bundle patch: insert the Host half.
+# The published home lives under the DSH home directory (default: <DSH_HOME>/home).
+- insert:
+    - id: dsh-home
+      name: "@local/dsh-home"
+      config: {}
